@@ -34,4 +34,4 @@ This repository is intended to preserve the original source code of the dumper. 
 
 If you're interested in Lua development, reverse engineering, script analysis, or related projects, feel free to join our Discord community:
 
-**Discord:** [Lunar Obfuscator](https://discord.gg/z8AkY6zeA)
+**Discord:** [Lunar Obfuscator](https://discord.gg/mGvPTRrrtr)
